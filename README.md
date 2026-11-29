@@ -93,12 +93,12 @@
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rakibu777&show_icons=true&bg_color=0d1117&title_color=8b5cf6&text_color=a78bfa&icon_color=8b5cf6&border_color=30363d" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakibu777&layout=compact&bg_color=0d1117&title_color=8b5cf6&text_color=a78bfa&border_color=30363d" height="170" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Rakibu777&show_icons=true&bg_color=0d1117&title_color=8b5cf6&text_color=a78bfa&icon_color=8b5cf6&border_color=30363d&v=2" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakibu777&layout=compact&bg_color=0d1117&title_color=8b5cf6&text_color=a78bfa&border_color=30363d&v=2" height="170" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Rakibu777&background=0d1117&ring=a78bfa&fire=facc15&currStreakNum=8b5cf6&sideNums=8b5cf6&currStreakLabel=a78bfa&sideLabels=a78bfa&dates=888888&stroke=8b5cf6&border=30363d" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Rakibu777&background=0d1117&ring=a78bfa&fire=facc15&currStreakNum=8b5cf6&sideNums=8b5cf6&currStreakLabel=a78bfa&sideLabels=a78bfa&dates=888888&stroke=8b5cf6&border=30363d&v=2" alt="GitHub Streak" />
 </div>
 
 ---
