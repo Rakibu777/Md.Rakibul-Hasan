@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 90" width="800" height="90">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#6d28d9"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+  <rect width="800" height="90" rx="12" fill="url(#g)"/>
+  <text x="400" y="54" text-anchor="middle" font-family="Courier New,monospace" font-size="24" fill="#fff">Code. Test. Commit. Push. Repeat.</text>
+</svg>

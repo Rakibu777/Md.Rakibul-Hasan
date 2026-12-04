@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240">
+  <style>
+    .t{font-family:'Courier New',monospace;font-size:18px;fill:#a78bfa;opacity:0;animation:show .01s forwards}
+    .g{fill:#4ade80}.w{fill:#e5e7eb}
+    @keyframes show{to{opacity:1}}
+    @keyframes blink{50%{opacity:0}}
+    .c{animation:blink 1s infinite}
+  </style>
+  <rect width="800" height="240" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="24" cy="22" r="6" fill="#ef4444"/><circle cx="44" cy="22" r="6" fill="#facc15"/><circle cx="64" cy="22" r="6" fill="#22c55e"/>
+  <text class="t" x="30" y="70"  style="animation-delay:.3s">$ booting rakibul-hasan.exe ...</text>
+  <text class="t g" x="30" y="100" style="animation-delay:1.2s">[ OK ] Loading C++ / Java / C# / PHP</text>
+  <text class="t g" x="30" y="130" style="animation-delay:2.1s">[ OK ] Mounting MySQL &amp; SQL Server</text>
+  <text class="t g" x="30" y="160" style="animation-delay:3s">[ OK ] Running test suites</text>
+  <text class="t w" x="30" y="200" style="animation-delay:4s">&gt; Welcome! Ready to build reliable software.</text>
+  <rect class="c" x="520" y="184" width="10" height="20" fill="#a78bfa" style="animation-delay:4s"/>
+</svg>
