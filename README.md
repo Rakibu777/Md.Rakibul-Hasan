@@ -130,13 +130,6 @@ An interactive 2D city simulation in C++ and OpenGL with day and night scenes an
 **Tech:** `C++` `OpenGL` `GLUT` `2D Computer Graphics` `Timer Animation` `Event Handling`
 🔗 [Source Code](https://github.com/Rakibu777/Modern-City-Visualization-using-Cpp-OpenGL)
 
-### 📂 Practice & Lab Repositories
-| Repository | Description |
-|---|---|
-| [Web Technologies](https://github.com/Rakibu777/Learning-web-technologies-spring2025-2026-sec-d) | HTML and web development practice |
-| [GitLab25](https://github.com/Rakibu777/GitLab25) | Git and GitLab version control practice |
-| [Software-EngineeringGit-lab](https://github.com/Rakibu777/Software-EngineeringGit-lab) | Software engineering lab work |
-
 ---
 
 ## 🎓 Certifications & Training
