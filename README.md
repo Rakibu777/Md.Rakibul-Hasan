@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,100:8b5cf6&height=180&section=header&text=Md.%20Rakibul%20Hasan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+the+future,+one+commit+at+a+time;CS+Student+%40+AIUB;Software+Developer+%7C+ML+%7C+QA+%26+Testing" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=CSE+Undergraduate+%40+AIUB;Software+Engineering+%7C+Full-Stack+%7C+QA+%26+Testing;Building+reliable%2C+impactful+software" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -16,77 +16,133 @@
 
 ## 👨‍💻 About Me
 
+CSE undergraduate at AIUB specializing in **software engineering**, with hands-on experience in **full-stack web development**, **desktop applications** and **database-driven systems**. Solid foundation in data structures, algorithms and software testing, with academic knowledge of data science and machine learning. Passionate about problem solving and continuous learning.
+
 | | |
 |---|---|
 | 👤 **Name** | Md. Rakibul Hasan |
 | 🎓 **University** | American International University-Bangladesh (AIUB) |
-| 💻 **Focus** | Software Development, Machine Learning, Data Science |
-| 📚 **Learning** | Data Mining, MIS, Software QA & Testing |
+| 📘 **Degree** | B.Sc. in Computer Science (Sep 2023 – Present) · CGPA: 3.73 |
+| 🏅 **Achievement** | Dean's List Honors, Fall 2024–2025 (GPA: 3.88) |
+| 💻 **Focus** | Software Engineering, Full-Stack Development, Software QA & Testing |
+| 📚 **Also exploring** | Data Structures & Algorithms, Data Science, Machine Learning |
 | 🔭 **Looking for** | Internships & project collaboration |
-| 💬 **Motto** | Make it work, make it right, make it fast |
+| 📍 **Location** | Dhaka, Bangladesh |
 
-> 💬 Ask me about: C++ · Java · C# · Web Technologies · Software Testing · Machine Learning
+> 💬 Ask me about: C++ · Java · C# · PHP · ASP.NET Core MVC · SQL · Software Testing
 
 ---
 
 ## 🛠️ Tech Stacks
 
-### 💻 Programming Languages
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+### 💻 Languages
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+
+### 🌐 Frontend
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-
-### 🚀 Frameworks & Libraries
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
-<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io" />
+<img src="https://img.shields.io/badge/JavaScript_(ES6)-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript ES6" />
+<img src="https://img.shields.io/badge/AJAX-0769AD?style=for-the-badge" alt="AJAX" />
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" alt="DaisyUI" />
-<img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
 
-### 📊 Data Science & Machine Learning
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-
-### ☁️ Tools & Development
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-<img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio" />
-<img src="https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge&logo=typeorm&logoColor=white" alt="TypeORM" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
-<img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/bKash-E2136E?style=for-the-badge" alt="bKash" />
-<img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
+### ⚙️ Backend
+<img src="https://img.shields.io/badge/PHP_(MVC)-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP MVC" />
+<img src="https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" />
+<img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
+<img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ADO.NET" />
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
 
 ### 🗄️ Databases
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
 <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
-<img src="https://img.shields.io/badge/SSMS-0078D4?style=for-the-badge" alt="SSMS" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge" alt="T-SQL" />
+<img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" alt="phpMyAdmin" />
+
+### 🧪 Testing
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
+<img src="https://img.shields.io/badge/Manual_Testing-8B5CF6?style=for-the-badge" alt="Manual Testing" />
+<img src="https://img.shields.io/badge/Unit_%26_Integration_Testing-8B5CF6?style=for-the-badge" alt="Unit and Integration Testing" />
+<img src="https://img.shields.io/badge/Test_Plan_%26_Test_Case_Design-8B5CF6?style=for-the-badge" alt="Test Plan and Test Case Design" />
+
+### 🖥️ Desktop & Graphics
+<img src="https://img.shields.io/badge/Windows_Forms-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Windows Forms" />
+<img src="https://img.shields.io/badge/Java_Swing-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Swing" />
+<img src="https://img.shields.io/badge/OpenGL_(GLUT)-5586A4?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL" />
+<img src="https://img.shields.io/badge/RDLC_ReportViewer-0078D4?style=for-the-badge" alt="RDLC ReportViewer" />
+
+### 🧰 Tools & Workflow
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+<img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio" />
+<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
+<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
+
+### 🧠 Core Concepts
+`Object-Oriented Programming` · `Data Structures` · `Algorithms` · `MVC Architecture` · `File Handling` · `Exception Handling` · `Regular Expressions` · `Session & Cookie Handling` · `CSRF Protection`
+
+---
+
+## 🚀 Featured Projects
+
+### 📚 Online Book Store — Full Stack Web App
+An online bookstore where customers browse, search and order books, and admins manage the store.
+- Signup/login with **password hashing**, **CSRF protection** and a **role-based admin panel**
+- **AJAX live search**, category filtering, cart and checkout with order status updates
+- Relational **MySQL** database with foreign keys and **REST-style JSON APIs**
+
+**Tech:** `PHP (MVC)` `PDO` `MySQLi` `MySQL` `JavaScript (AJAX, Fetch API)` `JSON` `HTML5` `CSS3`
+🔗 [Source Code](https://github.com/Rakibu777/Online-Book-Store-WEB)
+
+### 🚗 Car Wash Management System — C# Desktop App
+A Windows Forms app for car wash and modification services with billing, receipts and sales reports.
+- Employee login with employee, customer, vehicle and service management
+- **Cash counter** with change calculation, payment settlement and **RDLC receipts**
+- Top-selling, revenue and gross profit **reports** from a SQL Server database
+
+**Tech:** `C#` `.NET Framework 4.8` `Windows Forms` `ADO.NET` `SQL Server (LocalDB)` `T-SQL` `RDLC / ReportViewer` `OOP`
+🔗 [Source Code](https://github.com/Rakibu777/Car-Wash-and-Modification-System-C-)
+
+### ✈️ Paradise Travels — Java Plane & Bus Booking App
+A Java Swing app to book plane and bus tickets, with separate user and admin panels.
+- Plane and bus booking with **fare calculation** and **seat selection**
+- Passenger and payment pages (card, bKash) with user and admin logins
+- Input validation, custom exceptions and a file-based admin panel for plane routes
+
+**Tech:** `Java` `Swing` `AWT` `OOP` `Event Handling` `File I/O` `Regex` `Custom Exceptions` `Collections`
+🔗 [Source Code](https://github.com/Rakibu777/Travel-Management-System-Java)
+
+### 🏙️ Modern City Visualization — Interactive 2D City Animation
+An interactive 2D city simulation in C++ and OpenGL with day and night scenes and weather effects.
+- 2D city scenes with buildings, school, mall, hospital and roads using OpenGL primitives
+- **Day/night modes** with sun, moon, clouds and a **rain effect**
+- Animated vehicles, airplane and smoke with keyboard and mouse controls
+
+**Tech:** `C++` `OpenGL` `GLUT` `2D Computer Graphics` `Timer Animation` `Event Handling`
+🔗 [Source Code](https://github.com/Rakibu777/Modern-City-Visualization-using-Cpp-OpenGL)
+
+### 📂 Practice & Lab Repositories
+| Repository | Description |
+|---|---|
+| [Web Technologies](https://github.com/Rakibu777/Learning-web-technologies-spring2025-2026-sec-d) | HTML and web development practice |
+| [GitLab25](https://github.com/Rakibu777/GitLab25) | Git and GitLab version control practice |
+| [Software-EngineeringGit-lab](https://github.com/Rakibu777/Software-EngineeringGit-lab) | Software engineering lab work |
+
+---
+
+## 🎓 Certifications & Training
+
+**IT Essentials** — CISCO Networking Academy · 70 hours · December 2023
+Troubleshooting, printers, mobile devices, networking concepts, operating systems, computer hardware, laptops.
 
 ---
 
@@ -103,16 +159,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| [Web Technologies](https://github.com/Rakibu777/Learning-web-technologies-spring2025-2026-sec-d) | HTML and web development practice |
-| [GitLab25](https://github.com/Rakibu777/GitLab25) | Git and GitLab version control practice |
-| [Software-EngineeringGit-lab](https://github.com/Rakibu777/Software-EngineeringGit-lab) | Software engineering lab work |
-
----
-
 ## 🌐 Let's Connect & Collaborate
 
 <div align="center">
@@ -123,7 +169,7 @@
 
 <br/><br/>
 
-<i>"Code is poetry, and every commit tells a story."</i>
+<i>"Make it work, make it right, make it fast."</i>
 
 ⭐ Star any repo you find interesting!
 
